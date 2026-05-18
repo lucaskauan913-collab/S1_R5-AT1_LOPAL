@@ -1,24 +1,14 @@
-let opcao = 0
-while (opcao != 3) {
+let num = 1
+quantidadeN = 0
+soma = 0
 
-    opcao = Number(prompt("digite uma opção:" + "\n" + "1-inserir produto " + "\n" + " 2-listar produtos " + "\n" + "3 - sair" + "\n"
-    ));
-    if (opcao == 1) {
-
-        alert("vc digitou inserir produto")
-
-    } else if (opcao == 2){
-
-        alert("listando produtos ...")
-
-} else if (opcao == 3) {
-
-    alert("encerrando")
-}else {
-    alert("opção inválida")
+while (num != 0) {
+    num = Number(prompt("digite um numero [0 para]"));
+    soma = soma + num;
+    quantidadeN++;
 
 }
-}
-//o uso do while é para o código é para repetir a pergunta e o código apenas acabar quando o usuário digitar 3
-//o else if é para falar se digitar 1 faça isso se não ai ele ja fala o proximo se
-// o else if da para ser substituido com swuit-case
+let media = soma / (quantidadeN -1);
+alert(
+    "quantidade:" + (quantidadeN -1) + "\n" + "soma: " + soma + "\n" + "Média: " + media
+);
